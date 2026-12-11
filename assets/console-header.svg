@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="351" viewBox="0 0 880 351" role="img" aria-labelledby="title desc">
   <title id="title">ZeeEmn · Replay Console</title>
-  <desc id="desc">The address bar cycles through Software engineer, Cybersecurity-oriented, and public contributions in the last year. ZeeEmn builds Windows apps and network tools. Featured project: FLICK, a free, open-source instant replay recorder for Windows. Rastro (Beta) is a Python CLI for discovering network devices and comparing saved scans.</desc>
+  <desc id="desc">The address bar cycles through Software engineer, Cybersecurity-oriented, and all-time GitHub contributions. ZeeEmn builds Windows apps and network tools. Featured project: FLICK, a free, open-source instant replay recorder for Windows. Rastro (Beta) is a Python CLI for discovering network devices and comparing saved scans.</desc>
   <defs>
     <linearGradient id="background" x2="0" y2="100%" gradientUnits="objectBoundingBox">
       <stop stop-color="#111320"/><stop offset="1" stop-color="#201126"/>
@@ -47,7 +47,7 @@
     <g class="motion" fill="#fff4ff" font-family="Consolas, monospace" font-size="24">
       <text x="155" y="223" clip-path="url(#typed-0)">Software engineer<tspan fill="#ff8ec8">▏</tspan></text>
       <text x="155" y="223" clip-path="url(#typed-1)">Cybersecurity-oriented<tspan fill="#ff8ec8">▏</tspan></text>
-      <text x="155" y="223" clip-path="url(#typed-2)" textLength="590" lengthAdjust="spacingAndGlyphs">46 public contributions in the last year<tspan fill="#ff8ec8">▏</tspan></text>
+      <text x="155" y="223" clip-path="url(#typed-2)" textLength="590" lengthAdjust="spacingAndGlyphs">Counting all-time contributions…<tspan fill="#ff8ec8">▏</tspan></text>
     </g>
     <rect class="motion" x="0" y="78" width="880" height="2" fill="#dfadff" opacity="0">
       <animate attributeName="y" values="78;249" dur="5s" repeatCount="indefinite"/>
