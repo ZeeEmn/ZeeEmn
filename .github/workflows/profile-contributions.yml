@@ -46,7 +46,7 @@ jobs:
 
           def count_contributions(year):
               start = f"{year}-01-01"
-              end = today.isoformat() if year == today.year else f"{year}-12-31"
+              end = f"{year}-12-31"
               query = urlencode({"from": start, "to": end})
               page = fetch(f"https://github.com/users/ZeeEmn/contributions?{query}")
               heading = re.search(r'id="js-contribution-activity-description"[^>]*>\s*([\d,]+)\s+contributions?\b', page)
