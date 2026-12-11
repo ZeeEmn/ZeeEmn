@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 166" role="img" aria-labelledby="title description">
+  <title id="title">FLICK</title>
+  <desc id="description">Free, open-source instant replay recorder for Windows.</desc>
+  <defs>
+    <linearGradient id="panel">
+      <stop stop-color="#131421"/><stop offset="1" stop-color="#281831"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#c792e7" stroke-opacity=".15"/>
+    </pattern>
+    <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+  </defs>
+  <rect x="1" y="1" width="878" height="164" rx="22" fill="url(#panel)" stroke="#775985" stroke-width="2"/>
+  <rect x="697" y="24" width="142" height="118" rx="12" fill="url(#grid)"/>
+  <path d="M716 83h104m-8-8 8 8-8 8" stroke="#ff8ec8" stroke-width="2.5" fill="none"/>
+  <circle class="motion" cx="716" cy="83" r="4" fill="#ff8ec8">
+    <animate attributeName="cx" values="716;820" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.8;1" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <text x="43" y="39" fill="#ff8ec8" font-family="Consolas, monospace" font-size="19" letter-spacing="2">FEATURED PROJECT</text>
+  <text x="41" y="94" fill="#fff4ff" font-family="Arial, sans-serif" font-size="52" font-weight="800">FLICK</text>
+  <text x="44" y="126" fill="#e6d8ee" font-family="Arial, sans-serif" font-size="22"><tspan x="44" dy="0">Free, open-source instant replay recorder for Windows.</tspan></text>
+</svg>
