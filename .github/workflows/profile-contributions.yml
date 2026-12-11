@@ -1,4 +1,4 @@
-name: Refresh public contribution count
+name: Refresh all-time contribution count
 on:
   push:
     paths:
@@ -18,26 +18,49 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Read GitHub's public contribution count
+      - name: Read GitHub's all-time contribution count
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from datetime import datetime, timezone
+          import json
+          import os
           from pathlib import Path
           import re
+          from urllib.parse import urlencode
           from urllib.request import Request, urlopen
 
-          request = Request(
-              "https://github.com/users/ZeeEmn/contributions",
-              headers={"User-Agent": "ZeeEmn-profile-contribution-count"},
-          )
-          with urlopen(request, timeout=30) as response:
-              html = response.read().decode("utf-8")
-          count = re.search(r"([\d,]+)\s+contributions?\s+in the last year", html)
-          if count is None:
-              raise RuntimeError("GitHub did not return a public contribution count")
+          def fetch(url, headers=None):
+              request = Request(url, headers={"User-Agent": "ZeeEmn-profile-contribution-count", **(headers or {})})
+              with urlopen(request, timeout=30) as response:
+                  return response.read().decode("utf-8")
+
+          account = json.loads(fetch("https://api.github.com/users/ZeeEmn", {
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "Accept": "application/vnd.github+json",
+          }))
+          first_year = int(account["created_at"][:4])
+          today = datetime.now(timezone.utc).date()
+
+          def count_contributions(year):
+              start = f"{year}-01-01"
+              end = today.isoformat() if year == today.year else f"{year}-12-31"
+              query = urlencode({"from": start, "to": end})
+              page = fetch(f"https://github.com/users/ZeeEmn/contributions?{query}")
+              heading = re.search(r'id="js-contribution-activity-description"[^>]*>\s*([\d,]+)\s+contributions?\b', page)
+              if not heading or f'data-from="{start} ' not in page or f'data-to="{end} ' not in page:
+                  raise RuntimeError(f"GitHub did not return the requested calendar range {start} to {end}")
+              return int(heading.group(1).replace(",", ""))
+
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              total = sum(pool.map(count_contributions, range(first_year, today.year + 1)))
+
           path = Path("assets/console-header.svg")
           updated, matches = re.subn(
-              r"[\d,]+ public contributions in the last year(?=<tspan)",
-              f"{count.group(1)} public contributions in the last year",
+              r"(?:Counting all-time contributions…|[\d,]+ total GitHub contributions)(?=<tspan)",
+              f"{total:,} total GitHub contributions",
               path.read_text(encoding="utf-8"),
           )
           if matches != 1:
@@ -52,5 +75,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/console-header.svg
-          git commit -m 'Refresh public contribution count'
+          git commit -m 'Refresh all-time contribution count'
           git push
