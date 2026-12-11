@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="351" viewBox="0 0 880 351" role="img" aria-labelledby="title desc">
   <title id="title">ZeeEmn · Replay Console</title>
-  <desc id="desc">ZeeEmn builds Windows apps and network tools. Featured project: FLICK, a free, open-source instant replay recorder for Windows. Rastro (Beta) is a Python CLI for discovering network devices and comparing saved scans.</desc>
+  <desc id="desc">The address bar cycles through Software engineer, Cybersecurity-oriented, and public contributions in the last year. ZeeEmn builds Windows apps and network tools. Featured project: FLICK, a free, open-source instant replay recorder for Windows. Rastro (Beta) is a Python CLI for discovering network devices and comparing saved scans.</desc>
   <defs>
     <linearGradient id="background" x2="0" y2="100%" gradientUnits="objectBoundingBox">
       <stop stop-color="#111320"/><stop offset="1" stop-color="#201126"/>
@@ -20,7 +20,10 @@
     <clipPath id="panel"><rect x="1" y="1" width="878" height="708" rx="24"/></clipPath>
     <clipPath id="track"><rect x="43" y="273" width="794" height="49" rx="8"/></clipPath>
     <pattern id="project-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#c792e7" stroke-opacity=".15"/></pattern>
-    <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+    <clipPath id="typed-0"><rect x="155" y="192" width="0" height="41"><animate attributeName="width" values="0.00;0.00;14.45;28.90;43.35;57.80;72.25;86.70;101.15;115.60;130.05;144.50;158.95;173.40;187.85;202.30;216.75;231.20;245.65;245.65;231.20;216.75;202.30;187.85;173.40;158.95;144.50;130.05;115.60;101.15;86.70;72.25;57.80;43.35;28.90;14.45;0.00;0.00;0.00" keyTimes="0;0.012;0.019647;0.027294;0.034941;0.042588;0.050235;0.057882;0.065529;0.073176;0.080824;0.088471;0.096118;0.103765;0.111412;0.119059;0.126706;0.134353;0.142;0.217;0.222529;0.228059;0.233588;0.239118;0.244647;0.250176;0.255706;0.261235;0.266765;0.272294;0.277824;0.283353;0.288882;0.294412;0.299941;0.305471;0.311;0.333333;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="typed-1"><rect x="155" y="192" width="0" height="41"><animate attributeName="width" values="0.00;0.00;14.45;28.90;43.35;57.80;72.25;86.70;101.15;115.60;130.05;144.50;158.95;173.40;187.85;202.30;216.75;231.20;245.65;260.10;274.55;289.00;303.45;317.90;317.90;303.45;289.00;274.55;260.10;245.65;231.20;216.75;202.30;187.85;173.40;158.95;144.50;130.05;115.60;101.15;86.70;72.25;57.80;43.35;28.90;14.45;0.00;0.00;0.00" keyTimes="0;0.345333;0.351242;0.357152;0.363061;0.36897;0.374879;0.380788;0.386697;0.392606;0.398515;0.404424;0.410333;0.416242;0.422152;0.428061;0.43397;0.439879;0.445788;0.451697;0.457606;0.463515;0.469424;0.475333;0.550333;0.554606;0.558879;0.563152;0.567424;0.571697;0.57597;0.580242;0.584515;0.588788;0.593061;0.597333;0.601606;0.605879;0.610152;0.614424;0.618697;0.62297;0.627242;0.631515;0.635788;0.640061;0.644333;0.666667;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="typed-2"><rect x="155" y="192" width="0" height="41"><animate attributeName="width" values="0.00;0.00;14.45;28.90;43.35;57.80;72.25;86.70;101.15;115.60;130.05;144.50;158.95;173.40;187.85;202.30;216.75;231.20;245.65;260.10;274.55;289.00;303.45;317.90;332.35;346.80;361.25;375.70;390.15;404.60;419.05;433.50;447.95;462.40;476.85;491.30;505.75;520.20;534.65;549.10;563.55;578.00;592.45;592.45;578.00;563.55;549.10;534.65;520.20;505.75;491.30;476.85;462.40;447.95;433.50;419.05;404.60;390.15;375.70;361.25;346.80;332.35;317.90;303.45;289.00;274.55;260.10;245.65;231.20;216.75;202.30;187.85;173.40;158.95;144.50;130.05;115.60;101.15;86.70;72.25;57.80;43.35;28.90;14.45;0.00;0.00" keyTimes="0;0.678667;0.681837;0.685008;0.688179;0.69135;0.69452;0.697691;0.700862;0.704033;0.707203;0.710374;0.713545;0.716715;0.719886;0.723057;0.726228;0.729398;0.732569;0.73574;0.738911;0.742081;0.745252;0.748423;0.751593;0.754764;0.757935;0.761106;0.764276;0.767447;0.770618;0.773789;0.776959;0.78013;0.783301;0.786472;0.789642;0.792813;0.795984;0.799154;0.802325;0.805496;0.808667;0.883667;0.885959;0.888252;0.890545;0.892837;0.89513;0.897423;0.899715;0.902008;0.904301;0.906593;0.908886;0.911179;0.913472;0.915764;0.918057;0.92035;0.922642;0.924935;0.927228;0.92952;0.931813;0.934106;0.936398;0.938691;0.940984;0.943276;0.945569;0.947862;0.950154;0.952447;0.95474;0.957033;0.959325;0.961618;0.963911;0.966203;0.968496;0.970789;0.973081;0.975374;0.977667;1" calcMode="discrete" dur="18s" repeatCount="indefinite"/></rect></clipPath>
+    <style>.still { display: none; } @media (prefers-reduced-motion: reduce) { .motion { display: none; } .still { display: inline; } }</style>
   </defs>
   <g clip-path="url(#panel)">
     <rect width="880" height="710" fill="url(#background)"/>
@@ -36,17 +39,15 @@
       <animate attributeName="r" values="7;14;7" dur="2.4s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values=".65;0;.65" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <g font-family="Arial, sans-serif">
-      <text x="39" y="177" fill="#fff4ff" font-size="104" font-weight="900" letter-spacing="-4">ZeeEmn</text>
-      <text x="46" y="220" fill="#e6d8ee" font-size="26">Windows apps &amp; network tools</text>
-    </g>
-    <g transform="translate(681 159)">
-      <circle r="67" fill="#171024" stroke="#875d9d" stroke-width="1.5"/>
-      <circle r="53" fill="none" stroke="#644876" stroke-dasharray="2 6"/>
-      <path d="M-15-24 25 0-15 24Z" fill="url(#accent)"/>
-      <path class="motion" d="M0-67a67 67 0 0 1 67 67" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
-      </path>
+    <text x="440" y="165" text-anchor="middle" fill="#fff4ff" font-family="Arial, sans-serif" font-size="94" font-weight="900" letter-spacing="-3">ZeeEmn</text>
+    <rect x="92" y="188" width="696" height="53" rx="24" fill="#130f20" stroke="#9b659c"/>
+    <circle cx="122" cy="212" r="7" fill="none" stroke="#ff8ec8" stroke-width="2"/>
+    <path d="m127 218 6 6" stroke="#ff8ec8" stroke-width="2" stroke-linecap="round"/>
+    <text x="155" y="223" fill="#fff4ff" font-family="Consolas, monospace" font-size="24" class="still">Software engineer</text>
+    <g class="motion" fill="#fff4ff" font-family="Consolas, monospace" font-size="24">
+      <text x="155" y="223" clip-path="url(#typed-0)">Software engineer<tspan fill="#ff8ec8">▏</tspan></text>
+      <text x="155" y="223" clip-path="url(#typed-1)">Cybersecurity-oriented<tspan fill="#ff8ec8">▏</tspan></text>
+      <text x="155" y="223" clip-path="url(#typed-2)" textLength="590" lengthAdjust="spacingAndGlyphs">44 public contributions in the last year<tspan fill="#ff8ec8">▏</tspan></text>
     </g>
     <rect class="motion" x="0" y="78" width="880" height="2" fill="#dfadff" opacity="0">
       <animate attributeName="y" values="78;249" dur="5s" repeatCount="indefinite"/>
