@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" role="img" aria-labelledby="title desc">
+  <title id="title">ZeeEm · FLICK</title>
+  <desc id="desc">A retro replay console with a moving timeline and a blinking recording light. FLICK is an instant replay recorder for Windows.</desc>
+  <defs>
+    <linearGradient id="background" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#111320"/><stop offset="1" stop-color="#201126"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ff72bd"/><stop offset="1" stop-color="#a199ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#bb3c8a" stop-opacity=".45"/><stop offset="1" stop-color="#bb3c8a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#c792e7" stroke-opacity=".13"/>
+    </pattern>
+    <pattern id="ticks" width="19" height="20" patternUnits="userSpaceOnUse">
+      <path d="M1 10v9" stroke="#a495bd" stroke-opacity=".75"/>
+    </pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="878" height="358" rx="24"/></clipPath>
+    <clipPath id="track"><rect x="43" y="273" width="794" height="49" rx="8"/></clipPath>
+    <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="880" height="360" fill="url(#background)"/>
+    <ellipse cx="674" cy="162" rx="285" ry="210" fill="url(#glow)"/>
+    <path d="M490 43h390v211H373z" fill="url(#grid)"/>
+    <path d="M43 75h794M43 251h794" stroke="#7b678c" stroke-opacity=".55"/>
+    <g fill="#d5c8e7" font-family="Consolas, monospace" font-size="19" letter-spacing="2">
+      <text x="44" y="53">ZEEEM<tspan fill="#9588a9"> / PROJECTS</tspan></text>
+      <text x="837" y="53" text-anchor="end">REC</text>
+    </g>
+    <circle cx="777" cy="47" r="5" fill="#ff83bb"/>
+    <circle class="motion" cx="777" cy="47" r="9" fill="none" stroke="#ff83bb">
+      <animate attributeName="r" values="7;14;7" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".65;0;.65" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <g font-family="Arial, sans-serif">
+      <text x="39" y="177" fill="#fff4ff" font-size="104" font-weight="900" letter-spacing="-4">FLICK</text>
+      <text x="46" y="220" fill="#e6d8ee" font-size="26">Instant replay for Windows</text>
+    </g>
+    <g transform="translate(681 159)">
+      <circle r="67" fill="#171024" stroke="#875d9d" stroke-width="1.5"/>
+      <circle r="53" fill="none" stroke="#644876" stroke-dasharray="2 6"/>
+      <path d="M-15-24 25 0-15 24Z" fill="url(#accent)"/>
+      <path class="motion" d="M0-67a67 67 0 0 1 67 67" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <rect class="motion" x="0" y="78" width="880" height="2" fill="#dfadff" opacity="0">
+      <animate attributeName="y" values="78;249" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.22;.22;0" keyTimes="0;.2;.8;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="43" y="273" width="794" height="49" rx="8" fill="#120d1e" stroke="#59436e"/>
+    <g clip-path="url(#track)">
+      <rect x="51" y="290" width="778" height="20" fill="url(#ticks)"/>
+      <path d="M52 297h775" stroke="#886794" stroke-opacity=".6"/>
+      <g class="motion">
+        <rect x="60" y="289" width="164" height="16" rx="4" fill="url(#accent)" opacity=".34"/>
+        <path d="M224 281v33" stroke="#ffb4df" stroke-width="3"/>
+        <animateTransform attributeName="transform" type="translate" values="-170 0;780 0" dur="6s" repeatCount="indefinite"/>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="878" height="358" rx="24" fill="none" stroke="#775985" stroke-width="2"/>
+</svg>
