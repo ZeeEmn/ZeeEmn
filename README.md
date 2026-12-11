@@ -1,15 +1,5 @@
-[![ZeeEm — FLICK, instant replay for Windows](assets/profile.svg)](https://github.com/ZeeEmn/FLICK)
+![ZeeEm replay console — Windows apps and network tools](assets/profile.svg)
 
-# ZeeEm
+[![Featured project: FLICK — Free, open-source instant replay recorder for Windows](assets/flick.svg)](https://github.com/ZeeEmn/FLICK)
 
-I build Windows apps and network tools.
-
-## Featured project
-
-### [FLICK](https://github.com/ZeeEmn/FLICK)
-
-Save what just happened with FLICK, a free, open-source instant replay recorder for Windows.
-
-## [Rastro](https://github.com/ZeeEmn/Rastro) (Beta)
-
-A Python command-line tool for discovering devices on a network and comparing saved scans to see what changed.
+[![Rastro (Beta) — Python CLI for discovering network devices and comparing saved scans](assets/rastro.svg)](https://github.com/ZeeEmn/Rastro)
