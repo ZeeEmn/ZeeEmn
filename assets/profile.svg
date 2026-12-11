@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" role="img" aria-labelledby="title desc">
-  <title id="title">ZeeEm · FLICK</title>
-  <desc id="desc">A retro replay console with a moving timeline and a blinking recording light. FLICK is an instant replay recorder for Windows.</desc>
+  <title id="title">ZeeEm · Replay Console</title>
+  <desc id="desc">A retro replay console with a moving timeline and a pulsing recording light.</desc>
   <defs>
-    <linearGradient id="background" x2="0" y2="1" gradientUnits="objectBoundingBox">
+    <linearGradient id="background" x2="0" y2="100%" gradientUnits="objectBoundingBox">
       <stop stop-color="#111320"/><stop offset="1" stop-color="#201126"/>
     </linearGradient>
     <linearGradient id="accent">
@@ -27,7 +27,7 @@
     <path d="M490 43h390v211H373z" fill="url(#grid)"/>
     <path d="M43 75h794M43 251h794" stroke="#7b678c" stroke-opacity=".55"/>
     <g fill="#d5c8e7" font-family="Consolas, monospace" font-size="19" letter-spacing="2">
-      <text x="44" y="53">ZEEEM<tspan fill="#9588a9"> / PROJECTS</tspan></text>
+      <text x="44" y="53">REPLAY CONSOLE</text>
       <text x="837" y="53" text-anchor="end">REC</text>
     </g>
     <circle cx="777" cy="47" r="5" fill="#ff83bb"/>
@@ -36,8 +36,8 @@
       <animate attributeName="opacity" values=".65;0;.65" dur="2.4s" repeatCount="indefinite"/>
     </circle>
     <g font-family="Arial, sans-serif">
-      <text x="39" y="177" fill="#fff4ff" font-size="104" font-weight="900" letter-spacing="-4">FLICK</text>
-      <text x="46" y="220" fill="#e6d8ee" font-size="26">Instant replay for Windows</text>
+      <text x="39" y="177" fill="#fff4ff" font-size="104" font-weight="900" letter-spacing="-4">ZEEEM</text>
+      <text x="46" y="220" fill="#e6d8ee" font-size="26">Windows apps &amp; network tools</text>
     </g>
     <g transform="translate(681 159)">
       <circle r="67" fill="#171024" stroke="#875d9d" stroke-width="1.5"/>
