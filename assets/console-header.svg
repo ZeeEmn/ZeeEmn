@@ -47,7 +47,7 @@
     <g class="motion" fill="#fff4ff" font-family="Consolas, monospace" font-size="24">
       <text x="155" y="223" clip-path="url(#typed-0)">Software engineer<tspan fill="#ff8ec8">▏</tspan></text>
       <text x="155" y="223" clip-path="url(#typed-1)">Cybersecurity-oriented<tspan fill="#ff8ec8">▏</tspan></text>
-      <text x="155" y="223" clip-path="url(#typed-2)" textLength="590" lengthAdjust="spacingAndGlyphs">Counting all-time contributions…<tspan fill="#ff8ec8">▏</tspan></text>
+      <text x="155" y="223" clip-path="url(#typed-2)" textLength="590" lengthAdjust="spacingAndGlyphs">50 total GitHub contributions<tspan fill="#ff8ec8">▏</tspan></text>
     </g>
     <rect class="motion" x="0" y="78" width="880" height="2" fill="#dfadff" opacity="0">
       <animate attributeName="y" values="78;249" dur="5s" repeatCount="indefinite"/>
