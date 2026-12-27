@@ -1,0 +1,39 @@
+name: Refresh contribution count
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the current count and publish it on the counter branch
+        run: |
+          python3 - <<'PY'
+          import re, urllib.request
+          from pathlib import Path
+          page = urllib.request.urlopen("https://github.com/users/ZeeEmn/contributions", timeout=30).read().decode()
+          found = re.search(r'id="js-contribution-activity-description"[^>]*>\s*([\d,]+)\s+contributions?\b', page)
+          if not found:
+              raise SystemExit("Could not read the contribution count")
+          svg, n = re.subn(r'(font-weight="bold">)[\d,]+(</tspan> contributions)',
+                           lambda m: m[1] + found[1] + m[2], Path("assets/pixel.svg").read_text(encoding="utf-8"))
+          if n != 1:
+              raise SystemExit("Could not find the count in the picture")
+          Path("/tmp/pixel.svg").write_text(svg, encoding="utf-8")
+          PY
+          git fetch -q origin counter && git show FETCH_HEAD:pixel.svg | cmp -s - /tmp/pixel.svg && exit 0
+          git checkout -q --orphan counter
+          git rm -rfq .
+          cp /tmp/pixel.svg pixel.svg
+          git add pixel.svg
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Update contribution count'
+          git push -qf origin counter
