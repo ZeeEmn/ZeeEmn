@@ -24,16 +24,23 @@ jobs:
           found = re.search(r'id="js-contribution-activity-description"[^>]*>\s*([\d,]+)\s+contributions?\b', page)
           if not found:
               raise SystemExit("Could not read the contribution count")
-          svg, n = re.subn(r'(font-weight="bold">)[\d,]+(</tspan> contributions)',
-                           lambda m: m[1] + found[1] + m[2], Path("assets/pixel.svg").read_text(encoding="utf-8"))
-          if n != 1:
-              raise SystemExit("Could not find the count in the picture")
-          Path("/tmp/pixel.svg").write_text(svg, encoding="utf-8")
+          Path("/tmp/count").mkdir(exist_ok=True)
+          for name in ("header.svg", "header-small.svg"):
+              svg, n = re.subn(r'(font-weight="bold">)[\d,]+(</tspan> contributions)',
+                               lambda m: m[1] + found[1] + m[2], Path("assets", name).read_text(encoding="utf-8"))
+              if n != 1:
+                  raise SystemExit(f"Could not find the count in {name}")
+              Path("/tmp/count", name).write_text(svg, encoding="utf-8")
           PY
-          git fetch -q origin counter && git show FETCH_HEAD:pixel.svg | cmp -s - /tmp/pixel.svg && exit 0
+          git fetch -q origin counter
+          same=yes
+          for f in header.svg header-small.svg; do
+            git show "FETCH_HEAD:$f" 2>/dev/null | cmp -s - "/tmp/count/$f" || same=no
+          done
+          [ "$same" = yes ] && exit 0
           git checkout -q --orphan counter
           git rm -rfq .
-          cp /tmp/pixel.svg pixel.svg
-          git add pixel.svg
+          cp /tmp/count/*.svg .
+          git add header.svg header-small.svg
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Update contribution count'
           git push -qf origin counter
